@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY package.json package-lock.json* ./
 COPY packages/shared/package.json ./packages/shared/
-COPY services/account/package.json ./services/account/
+COPY services/account/package.json ./services/account/ 
 
 RUN npm ci --workspace=@novapay/shared --workspace=@novapay/account
 
