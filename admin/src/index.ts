@@ -13,7 +13,7 @@ const logger = createLogger('admin-service');
 
 const app = express();
 
-app.use(express.json());
+app.use(express.json()); 
 app.use(requestIdMiddleware);
 app.use(requestLogger);
 app.use(createMetricsMiddleware('admin'));
